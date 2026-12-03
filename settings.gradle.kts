@@ -1,1 +1,1 @@
-rootProject.name = "template-bff"
+rootProject.name = "tnote-web"
